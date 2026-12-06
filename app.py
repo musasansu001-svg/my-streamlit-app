@@ -7,7 +7,7 @@ from zoneinfo import ZoneInfo
 
 # ページ設定
 st.set_page_config(
-    page_title="中学受験 算数道場",
+    page_title="中学受験　塾 by むさ",
     page_icon="📚",
     layout="centered"
 )
@@ -36,7 +36,7 @@ def get_daily_question():
     return rng.choice(questions)
 
 # タイトル
-st.title("📚 中学受験 算数道場")
+st.title("📚 中学受験　塾 by むさ")
 
 st.caption(
     f"今日の日付：{today.strftime('%Y年%m月%d日')}"
@@ -115,5 +115,5 @@ if st.session_state.get("started", False):
 st.divider()
 
 st.caption(
-    "中学受験 算数道場｜毎日1問チャレンジ"
+    "中学受験　塾 by むさ｜毎日1問チャレンジ"
 )
